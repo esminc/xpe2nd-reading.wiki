@@ -44,7 +44,7 @@
 
 ## 外部参考文献
 
-* ジュンク堂で訳者の @kdmsnr と @kakutani が話した録画がある。書籍に載っていない原著者の Kent Beck がどういった人物か話している。 https://www.\
+* ジュンク堂で訳者の @kdmsnr と @kakutani が話した録画がある。書籍に載っていない原著者の Kent Beck がどういった人物か話している。 https://www.
 youtube.com/watch?v=YRFWWS_2Epo&feature=youtu.be
 * @takahashim の日記がオススメ http://d.hatena.ne.jp/takahashim/20150625/p1
 * @hiranabe の End of Methodology をあわせて読むと良い http://blogs.itmedia.co.jp/hiranabe/2011/05/end-of-methodology-ja.html
