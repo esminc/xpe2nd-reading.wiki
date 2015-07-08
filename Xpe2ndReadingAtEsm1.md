@@ -4,7 +4,7 @@
 * 場所: 永和システムマネジメント 和じゃスペース
 * 参加者: @kakutani, @fkino, @chibamem, @koic, @kunitoo, @gissan, @aikyo02, @tkm-kj, @moro, @muryoimpl, @kbaba1001, @thkymtks, @hidenba, @emattsan, @mhirata, @t-saito, @hrysd, @mtsmfm, @flada_auxv, @ursm, @hibariya, @yucato24hours, @onionSoup, @nsgc, @amapyon
 
-初回の本日はチェックイン〜2章 運転を学ぶを読みました。
+初回の本日はチェックイン〜前振り〜『2章 運転を学ぶ』〜『3章 価値、原則、プラクティス』の流れで進めました。
 
 ## 前振り
 
