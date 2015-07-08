@@ -2,8 +2,7 @@
 
 * 日時: 2015年7月8日(水) 14:00-15:00
 * 場所: 永和システムマネジメント 和じゃスペース
-* 参加者: @kakutani, @fkino, @chibamem, @koic, @kunitoo, @gissan, @aikyo02, @tkm-kj, @moro, @muryoimpl, @kbaba1001, @thkymtks, @hidenba, @emma\
-tan, @mhirata, @t-saito, @hrysd, @mtsmfm, @flada_auxv, @ursm, @hibariya, @yucato24hours, @onionSoup, @nsgc
+* 参加者: @kakutani, @fkino, @chibamem, @koic, @kunitoo, @gissan, @aikyo02, @tkm-kj, @moro, @muryoimpl, @kbaba1001, @thkymtks, @hidenba, @emmatan, @mhirata, @t-saito, @hrysd, @mtsmfm, @flada_auxv, @ursm, @hibariya, @yucato24hours, @onionSoup, @nsgc
 
 初回の本日はチェックイン〜2章 運転を学ぶを読みました。
 
