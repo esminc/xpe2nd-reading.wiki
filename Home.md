@@ -4,4 +4,4 @@
 
 ## 各回の開催ログ
 
-* [第1回](Xpe2ndReadingAtEsm1)
+* [第1回](Xpe2ndReadingAtEsm1) 2015年7月8日(水) 14:00-15:00 に開催しました
