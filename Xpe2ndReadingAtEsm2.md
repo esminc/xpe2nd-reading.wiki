@@ -32,10 +32,13 @@
 * ドキュメントを書かないために、動くテストを書く、読みやすくするためリファクタリングする、メタファーですよ。。。と考えられるけど必要なドキュメントは書くと良いですね。
 * 誰のためのものか分からない例は "大量" の "内部" ドキュメント (Write only document) 。必要なドキュメントは必要。
 * 25pの図、どれが湾なのか分からない。
-* outer loop (受け入れテスト) と inner loop (単体テスト) ![feedback loop](https://pbs.twimg.com/media/CKf7uY6UwAAE6iG.png)
+* outer loop (受け入れテスト) と inner loop (単体テスト) 。ホワイトボード図参照。
 * 形容詞の perfect と他動詞の perfect は発音が違う
 
+### ホワイトボード
+
 ![values and principles](https://pbs.twimg.com/media/CKf7uwdUsAAhO80.png)
+![feedback loop](https://pbs.twimg.com/media/CKf7uY6UwAAE6iG.png)
 
 ## 次回
 
