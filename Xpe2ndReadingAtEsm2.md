@@ -2,7 +2,7 @@
 
 * 日時: 2015年7月22日(水) 14:00-15:00
 * 場所: 永和システムマネジメント 和じゃスペース
-* 参加者: @kakutani, @fkino, @chibamem, @koic, @kunitoo, @gissan, @aikyo02, @tkm-kj, @muryoimpl, @thkymtks, @emattsan, @t-saito, @hrysd, @mtsmfm, @hidenba, @hibariya, @yucato24hours, @onionSoup, @nsgc, @mhirata, @hiranabe
+* 参加者: @kakutani, @fkino, @chibamem, @koic, @kunitoo, @gissan, @aikyo02, @tkm-kj, @muryoimpl, @thkymtks, @emattsan, @t-saito, @hrysd, @mtsmfm, @hidenba, @hibariya, @yucato24hours, @onionSoup, @nsgc, @mhirata, @hiranabe @ursm
 
 『4章 価値』〜『5章 原則』の改善 (Improvement) までの流れで進めました。
 
