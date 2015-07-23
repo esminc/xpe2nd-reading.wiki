@@ -4,7 +4,7 @@
 * 場所: 永和システムマネジメント 和じゃスペース
 * 参加者: @kakutani, @fkino, @chibamem, @koic, @kunitoo, @gissan, @aikyo02, @tkm-kj, @muryoimpl, @thkymtks, @emattsan, @t-saito, @hrysd, @mtsmfm, @hidenba, @hibariya, @yucato24hours, @onionSoup, @nsgc, @mhirata, @hiranabe, @ursm
 
-『4章 価値』〜『5章 原則』の改善 (Improvement) までの流れで進めました。
+『4章 価値』〜『5章 原則』の改善 (Improvement) の流れで進めました。
 
 ## 4章 価値
 
