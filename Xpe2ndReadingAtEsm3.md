@@ -4,7 +4,7 @@
 * 場所: 永和システムマネジメント 和じゃスペース
 * 参加者: @kakutani, @fkino, @chibamem, @koic, @kunitoo, @gissan, @aikyo02, @tkm-kj, @muryoimpl, @thkymtks, @emattsan, @hrysd, @mtsmfm, @yucato24hours, @onionSoup, @nsgc, @flada-auxv, @mhirata, @amapyon, @hibariya, @ursm, @iepyon
 
-『5章 原則』の多様性 (Divercity) 〜『5章 原則』の改善 (Improvement) の流れで進めました。
+『5章 原則』の多様性 (Divercity) 〜『5章 原則』の失敗 (Failure) の流れで進めました。
 
 ## 『5章 原則』
 
