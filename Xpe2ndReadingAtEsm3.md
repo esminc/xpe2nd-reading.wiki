@@ -1,6 +1,6 @@
 # エクストリームプログラミング読書会＠ESM#3
 
-* 日時: 2015年7月22日(水) 14:00-15:00
+* 日時: 2015年8月5日(水) 14:00-15:00
 * 場所: 永和システムマネジメント 和じゃスペース
 * 参加者: @kakutani, @fkino, @chibamem, @koic, @kunitoo, @gissan, @aikyo02, @tkm-kj, @muryoimpl, @thkymtks, @emattsan, @hrysd, @mtsmfm, @yucato24hours, @onionSoup, @nsgc, @flada-auxv, @mhirata, @amapyon, @hibariya, @ursm, @iepyon
 
