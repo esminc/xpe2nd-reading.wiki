@@ -4,7 +4,7 @@
 * 場所: 永和システムマネジメント 和じゃスペース
 * 参加者: @kakutani, @fkino, @chibamem, @koic, @kunitoo, @gissan, @aikyo02, @muryoimpl, @nsgc, @hibariya, @flada-auxv, @takiy33, @tkm-kj, @htkymtks, @yucao24hours, @t-saito, @mtsmfm, @mhirata
 
-『7章 主要プラクティス』の全員同席 (Sit Together) 〜『6章 xxx』の流れで進めました。
+『7章 主要プラクティス』の全員同席 (Sit Together) 〜ストーリー (Stories)の流れで進めました。
 
 ## 『7章 主要プラクティス』
 
